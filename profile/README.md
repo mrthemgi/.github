@@ -1,220 +1,123 @@
-<h1 align="center">Hi 👋 I'm Wersy</h1>
+<div align="center">
 
-<h3 align="center">
-Software Engineer • Laravel Architect • Founder of Dazho
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:0f766e&height=190&section=header&text=Wersy&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Laravel%20Architect%20%7C%20Founder&descAlignY=62&descSize=16" width="100%" alt="Wersy — Software Engineer, Laravel Architect and Founder" />
 
-<p align="center">
-Think in systems. Build the infrastructure of tomorrow.
-</p>
+### Building reliable software, scalable platforms, and the infrastructure behind them.
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&center=true&vCenter=true&width=800&lines=Software+Engineer+%26+Founder;Architecting+Scalable+Systems;Building+Digital+Infrastructure;Creating+AI+Powered+Products;Laravel+%7C+PHP+%7C+Docker+%7C+Cloud;Founder+of+Dazho+Studios" />
-</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=mrthemgi&style=flat-square&color=6366f1)](https://github.com/mrthemgi)
+[![Followers](https://img.shields.io/github/followers/mrthemgi?style=flat-square&label=Followers)](https://github.com/mrthemgi?tab=followers)
+[![Stars](https://img.shields.io/github/stars/mrthemgi?affiliations=OWNER&style=flat-square&label=Stars)](https://github.com/mrthemgi?tab=repositories)
 
-<p align="center">
-
-<a href="https://github.com/mrthemgi">
-<img src="https://komarev.com/ghpvc/?username=mrthemgi&style=for-the-badge&color=blue" />
-</a>
-
-<a href="https://github.com/mrthemgi?tab=followers">
-<img src="https://img.shields.io/github/followers/mrthemgi?style=for-the-badge" />
-</a>
-
-<a href="https://github.com/mrthemgi">
-<img src="https://img.shields.io/github/stars/mrthemgi?affiliations=OWNER&style=for-the-badge" />
-</a>
-
-</p>
+</div>
 
 ---
 
-# About Me
+## About
 
-```php
-class Wersy
+I'm **Yousef Moghadam**, also known as **Wersy** — a software engineer, Laravel architect, and technology founder focused on designing and operating production-grade digital products.
+
+My work spans backend engineering, system architecture, infrastructure, DevOps, application security, and AI-powered products. I care about the engineering behind a product as much as the experience it delivers.
+
+~~~php
+final class Wersy
 {
-    public string $role = "Software Engineer";
-
-    public string $company = "Dazho";
+    public string $role = 'Software Engineer & Founder';
 
     public array $focus = [
-        "Software Architecture",
-        "Backend Engineering",
-        "Artificial Intelligence",
-        "Automation",
-        "Cloud Infrastructure",
-        "Open Source"
+        'Software Architecture',
+        'Laravel & Backend Engineering',
+        'Cloud Infrastructure & DevOps',
+        'Application Security',
+        'AI & Automation',
+        'Product Engineering',
     ];
 
-    public string $motto =
-        "Build systems, not products.";
+    public string $principle = 'Build systems, not just products.';
 }
-```
+~~~
 
----
+## Technology Stack
 
-# Tech Stack
-
-### Languages
+**Core engineering**
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=php,js,html,css,mysql,postgres,python"/>
-
+  <img src="https://skillicons.dev/icons?i=php,laravel,livewire,js,ts,python,html,css" alt="PHP, Laravel, Livewire, JavaScript, TypeScript, Python, HTML and CSS" />
 </p>
 
-### Frameworks
+**Data & application layer**
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=laravel,tailwind,react,ts,bootstrap"/>
-
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,tailwind,alpinejs,bootstrap,vite" alt="MySQL, PostgreSQL, Redis, Tailwind CSS, Alpine.js, Bootstrap and Vite" />
 </p>
 
-### Infrastructure
+**Infrastructure & delivery**
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=ubuntu,docker,linux,nginx,redis,git,github"/>
-
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,cloudflare,git,github,githubactions" alt="Linux, Ubuntu, Docker, Nginx, Cloudflare, Git, GitHub and GitHub Actions" />
 </p>
 
-### Tools
+**Engineering tools**
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=phpstorm,pycharm,webstorm,powershell,md,postman,figma,npm,vite,vscode,"/>
-
+  <img src="https://skillicons.dev/icons?i=phpstorm,pycharm,webstorm,vscode,powershell,postman,figma,npm" alt="PhpStorm, PyCharm, WebStorm, VS Code, PowerShell, Postman, Figma and npm" />
 </p>
+
+## Active Projects
+
+The following products and platforms are actively being developed or operated. Project links include campaign parameters so visits originating from this GitHub profile can be identified in website analytics.
+
+| Project | Website / Platform | Role |
+|---|---|---|
+| **Dazho 360** | [dazho360.ir](https://dazho360.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=dazho360_website) | Founder & Management |
+| **DazhoCloud** | [Website](https://dazhocloud.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=dazhocloud_website) · [Control Panel](https://panel.dazhocloud.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=dazhocloud_panel) | Founder & Management |
+| **Melovo Music** | [melovo.ir](https://melovo.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=melovo_website) | Founder & Management |
+| **NobatVakil** | [nobatvakil.com](https://nobatvakil.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=nobatvakil_website) | Chief Technology Officer |
+| **NobatVakil CRM** | [crm.nobatvakil.com](https://crm.nobatvakil.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=nobatvakil_crm) | Chief Technology Officer |
+| **NobatVakil AI Studio** | [ai.nobatvakil.com](https://ai.nobatvakil.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=nobatvakil_ai_studio) | Chief Technology Officer |
+| **NobatMoshaver** | [nobatmoshaver.com](https://nobatmoshaver.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=nobatmoshaver_website) | Chief Technology Officer |
+| **NobatMoshaver AI Studio** | [ai.nobatmoshaver.com](https://ai.nobatmoshaver.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=nobatmoshaver_ai_studio) | Chief Technology Officer |
+| **GS Boosting** | [gsboosting.com](https://gsboosting.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=gsboosting_website) | Chief Technology Officer |
+| **Vandiyar** | [Website](https://vandiyar.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=vandiyar_website) · [Application](https://app.vandiyar.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=vandiyar_app) | Technical Oversight & Engineering Governance |
+
+**Infrastructure & DevOps:** I also handle infrastructure management and DevOps responsibilities across the projects listed above.
+
+## Engineering Principles
+
+- **Architecture first:** design for clarity, maintainability, and evolution.
+- **Security by design:** treat security as an engineering requirement, not a final checklist.
+- **Operational ownership:** build, deploy, monitor, and maintain what ships.
+- **Automation:** reduce repetitive work and make delivery predictable.
+- **Engineering quality:** favor reliable solutions over shortcuts.
+- **Long-term thinking:** build foundations that can support future growth.
+
+## GitHub Analytics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrthemgi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrthemgi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=mrthemgi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+## Find Me Online
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrthemgi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousef-moghadam-416226224)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DazhoStudios)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yousefmoghadam.one)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@wersiofficial)
+[![Docker Hub](https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/u/wersy23)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/wersy23)
+[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/wersy23)
+
+</div>
 
 ---
 
-# Current Projects
+<div align="center">
 
-- Dazho
-- Dazho 360
-- Enterprise Software
-- AI Products
-- Automation Platforms
-- Developer Tools
+*Building technology that lasts.*
 
----
-
-# Engineering Principles
-
-- Build systems, not products.
-- Security is never optional.
-- Quality is never compromised.
-- Automation first.
-- Long-term thinking.
-- Trust is never for sale.
-
----
-
-# GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mrthemgi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrthemgi&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=mrthemgi&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mrthemgi&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mrthemgi&theme=tokyonight&no-frame=true&column=4&margin-w=15"/>
-
-</p>
-
----
-
-# Tech I Work With
-
-<p align="center">
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=php,laravel,livewire,mysql,postgres,redis,docker,linux,nginx,git,github,tailwind,alpinejs,js,vite,postman,figma"/>
-
-</p>
-
----
-
-# Connect
-
-<p align="center">
-
-<a href="https://github.com/mrthemgi">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://t.me/DazhoStudios">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/yousefmoghadam.one">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/yousef-moghadam-416226224">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.threads.com/@yousefmoghadam.one">
-<img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white"/>
-</a>
-
-<a href="https://www.youtube.com/@wersiofficial">
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
-
-<a href="https://hub.docker.com/u/wersy23">
-<img src="https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-</a>
-
-<a href="https://huggingface.co/wersy23">
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-</a>
-
-<a href="https://www.postman.com/wersy23">
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</a>
-
-<a href="https://www.facebook.com/share/1RjzgWnMEE/">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-</a>
-
-<a href="https://pin.it/5pZUI9JEL">
-<img src="https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-
-> Building technology that lasts.
-
-</p>
+</div>
