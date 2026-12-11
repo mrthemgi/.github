@@ -5,8 +5,16 @@
 ### Building reliable software, scalable platforms, and the infrastructure behind them.
 
 [![Profile Views](https://komarev.com/ghpvc/?username=mrthemgi&style=flat-square&color=6366f1)](https://github.com/mrthemgi)
-[![Followers](https://img.shields.io/github/followers/mrthemgi?style=flat-square&label=Followers)](https://github.com/mrthemgi?tab=followers)
-[![Stars](https://img.shields.io/github/stars/mrthemgi?affiliations=OWNER&style=flat-square&label=Stars)](https://github.com/mrthemgi?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/mrthemgi?style=flat-square&label=Followers&color=0ea5e9)](https://github.com/mrthemgi?tab=followers)
+[![Stars](https://img.shields.io/github/stars/mrthemgi?affiliations=OWNER&style=flat-square&label=Stars&color=eab308)](https://github.com/mrthemgi?tab=repositories)
+
+![Software Engineer](https://img.shields.io/badge/Software_Engineer-2563EB?style=flat-square)
+![Laravel Architect](https://img.shields.io/badge/Laravel_Architect-FF2D20?style=flat-square)
+![System Architecture](https://img.shields.io/badge/System_Architecture-7C3AED?style=flat-square)
+![Cloud & DevOps](https://img.shields.io/badge/Cloud_%26_DevOps-0F766E?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-DC2626?style=flat-square)
+![AI Engineering](https://img.shields.io/badge/AI_Engineering-0891B2?style=flat-square)
+![Product Engineering](https://img.shields.io/badge/Product_Engineering-9333EA?style=flat-square)
 
 </div>
 
