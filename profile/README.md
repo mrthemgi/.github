@@ -7,6 +7,8 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=mrthemgi&style=flat-square&color=6366f1)](https://github.com/mrthemgi)
 [![Followers](https://img.shields.io/github/followers/mrthemgi?style=flat-square&label=Followers&color=0ea5e9)](https://github.com/mrthemgi?tab=followers)
 [![Stars](https://img.shields.io/github/stars/mrthemgi?affiliations=OWNER&style=flat-square&label=Stars&color=eab308)](https://github.com/mrthemgi?tab=repositories)
+[![GitHub Developer Program Member](https://img.shields.io/badge/GitHub_Developer_Program-Member-181717?style=flat-square&logo=github)](https://github.com/developer-program)
+[![GitHub Achievements](https://img.shields.io/badge/GitHub-Achievements-8957E5?style=flat-square&logo=github)](https://github.com/mrthemgi)
 
 ![Software Engineer](https://img.shields.io/badge/Software_Engineer-2563EB?style=flat-square)
 ![Laravel Architect](https://img.shields.io/badge/Laravel_Architect-FF2D20?style=flat-square)
@@ -70,6 +72,15 @@ final class Wersy
 <p>
   <img src="https://skillicons.dev/icons?i=phpstorm,pycharm,webstorm,vscode,powershell,postman,figma,npm" alt="PhpStorm, PyCharm, WebStorm, VS Code, PowerShell, Postman, Figma and npm" />
 </p>
+
+## GitHub Recognition & Achievements
+
+I am a **GitHub Developer Program Member**, building with the GitHub API and participating in the GitHub developer ecosystem.
+
+GitHub also recognizes developer activity through profile achievements. My current achievement badges and their details are displayed on my [GitHub profile](https://github.com/mrthemgi), where GitHub maintains the official, automatically awarded badges.
+
+[![Developer Program](https://img.shields.io/badge/Developer_Program-Member-181717?style=for-the-badge&logo=github)](https://github.com/developer-program)
+[![View GitHub Achievements](https://img.shields.io/badge/View-My_GitHub_Achievements-8957E5?style=for-the-badge&logo=github)](https://github.com/mrthemgi)
 
 ## Startup Ventures
 
