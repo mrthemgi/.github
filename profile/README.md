@@ -90,6 +90,22 @@ The following table lists startup products and platforms I am actively building,
 
 **Infrastructure & DevOps:** I also handle infrastructure management and DevOps responsibilities across the startup projects listed above.
 
+## Independent Projects
+
+Projects I independently conceived and built — from the original idea to implementation. These are personal creations, separate from my startup ventures and client work.
+
+| Project | Description | Technology | Role |
+|---|---|---|---|
+| [Crash Bandicoot PC Launcher](https://github.com/mrthemgi/crash-bandicoot-pc-launcher) | A custom desktop launcher for **Crash of the Titans** and **Mind Over Mutant**, bringing both games into one interface with direct Dolphin emulator launching, dynamic backgrounds and music, saved game selection, and keyboard navigation. | Python 3.11 · PyQt6 · Pygame · Dolphin Emulator | Creator & Developer |
+
+## Open-Source Collaborations
+
+Open-source projects and communities I collaborate with beyond my independently owned work.
+
+| Project | Description | Role |
+|---|---|---|
+| [Dokploy](https://github.com/Dokploy/dokploy) | An open-source, self-hostable deployment platform for managing applications, databases, and infrastructure. | Dedicated Collaborator |
+
 ## Websites Built by Me
 
 Websites I have designed, developed, or delivered for organizations and businesses. These are presented separately from my startup ventures.
