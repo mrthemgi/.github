@@ -16,7 +16,7 @@
 
 I'm **Yousef Moghadam**, also known as **Wersy** — a software engineer, Laravel architect, and technology founder focused on designing and operating production-grade digital products.
 
-My work spans backend engineering, system architecture, infrastructure, DevOps, application security, and AI-powered products. I care about the engineering behind a product as much as the experience it delivers.
+My work spans backend engineering, system architecture, infrastructure, DevOps, cybersecurity, AI security, and AI-powered products. I care about the engineering behind a product as much as the experience it delivers.
 
 ~~~php
 final class Wersy
@@ -27,8 +27,9 @@ final class Wersy
         'Software Architecture',
         'Laravel & Backend Engineering',
         'Cloud Infrastructure & DevOps',
-        'Application Security',
-        'AI & Automation',
+        'Cybersecurity & Application Security',
+        'AI Security & Secure AI Systems',
+        'AI Engineering & Automation',
         'Product Engineering',
     ];
 
@@ -62,11 +63,11 @@ final class Wersy
   <img src="https://skillicons.dev/icons?i=phpstorm,pycharm,webstorm,vscode,powershell,postman,figma,npm" alt="PhpStorm, PyCharm, WebStorm, VS Code, PowerShell, Postman, Figma and npm" />
 </p>
 
-## Active Projects
+## Startup Ventures
 
-The following products and platforms are actively being developed or operated. Project links include campaign parameters so visits originating from this GitHub profile can be identified in website analytics.
+The following table lists startup products and platforms I am actively building, managing, or helping lead. Links include campaign parameters to identify visits originating from this GitHub profile in website analytics.
 
-| Project | Website / Platform | Role |
+| Startup / Product | Website / Platform | Role |
 |---|---|---|
 | **Dazho 360** | [dazho360.ir](https://dazho360.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=dazho360_website) | Founder & Management |
 | **DazhoCloud** | [Website](https://dazhocloud.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=dazhocloud_website) · [Control Panel](https://panel.dazhocloud.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=dazhocloud_panel) | Founder & Management |
@@ -79,12 +80,35 @@ The following products and platforms are actively being developed or operated. P
 | **GS Boosting** | [gsboosting.com](https://gsboosting.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=gsboosting_website) | Chief Technology Officer |
 | **Vandiyar** | [Website](https://vandiyar.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=vandiyar_website) · [Application](https://app.vandiyar.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=project_portfolio&utm_content=vandiyar_app) | Technical Oversight & Engineering Governance |
 
-**Infrastructure & DevOps:** I also handle infrastructure management and DevOps responsibilities across the projects listed above.
+**Infrastructure & DevOps:** I also handle infrastructure management and DevOps responsibilities across the startup projects listed above.
+
+## Websites Built by Me
+
+Websites I have designed, developed, or delivered for organizations and businesses. These are presented separately from my startup ventures.
+
+| Website / Client | Status | Website | Industry |
+|---|:---:|---|---|
+| **ArianTaraz.org** | ✅ | [ariantaraz.org](https://ariantaraz.org/?utm_source=github&utm_medium=profile_readme&utm_campaign=website_portfolio&utm_content=ariantaraz) | Accounting institute and training center |
+| **AyobMechanic** | ✅ | [ayobmechanic.ir](https://ayobmechanic.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=website_portfolio&utm_content=ayobmechanic) | Passenger car repair workshop |
+| **Roohi Service** | ✅ | [Roohi24.ir](https://roohi24.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=website_portfolio&utm_content=roohi_service) | Home appliance repair services |
+| **DeltaDart** | ✅ | [deltadart.ir](https://deltadart.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=website_portfolio&utm_content=deltadart) | Pet store |
+| **BadiAzma** | ✅ | [badiazma.ir](https://badiazma.ir/?utm_source=github&utm_medium=profile_readme&utm_campaign=website_portfolio&utm_content=badiazma) | Industrial and laboratory equipment store |
+
+## Former Projects & Ended Collaborations
+
+This section is an extension of the website portfolio. It lists websites from previous collaborations that are no longer active or are no longer under my collaboration.
+
+| Website / Client | Website | Industry |
+|---|---|---|
+| **HooyarTeb** | [hooyarteb.com](https://hooyarteb.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=former_projects&utm_content=hooyarteb) | Medical and laboratory equipment store |
+| **Minapay** | [minapay.com](https://minapay.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=former_projects&utm_content=minapay) | Online currency exchange and gift card services |
+| **ArazStyle** | [arazstyle.com](https://arazstyle.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=former_projects&utm_content=arazstyle) | Fashion and clothing store |
 
 ## Engineering Principles
 
 - **Architecture first:** design for clarity, maintainability, and evolution.
-- **Security by design:** treat security as an engineering requirement, not a final checklist.
+- **Security by design:** treat cybersecurity as an engineering requirement, not a final checklist.
+- **Secure AI by design:** consider AI-specific threats, data protection, and model-integrity risks throughout the lifecycle.
 - **Operational ownership:** build, deploy, monitor, and maintain what ships.
 - **Automation:** reduce repetitive work and make delivery predictable.
 - **Engineering quality:** favor reliable solutions over shortcuts.
